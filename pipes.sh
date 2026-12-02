@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# ==========================================
+# Changed by: Aaron
+# Date: December 2, 2026
+# ==========================================
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
 #
@@ -29,7 +33,7 @@ VERSION=1.3.0
 
 M=32768  # Bash RANDOM maximum + 1
 p=1      # number of pipes
-f=75     # frame rate
+f=100    # frame rate
 s=13     # probability of straight fitting
 r=2000   # characters limit
 t=0      # iteration counter for -r character limit
